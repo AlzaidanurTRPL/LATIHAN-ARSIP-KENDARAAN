@@ -1,0 +1,3 @@
+C:/Users/zay/Desktop/alpro/ArsipDataKendaraan_015/cmake-build-debug/CMakeFiles/ArsipDataKendaraan_015.dir
+C:/Users/zay/Desktop/alpro/ArsipDataKendaraan_015/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/zay/Desktop/alpro/ArsipDataKendaraan_015/cmake-build-debug/CMakeFiles/rebuild_cache.dir
